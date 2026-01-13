@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Stephanie Claire N. Nique</h1>
 <h3 align="center">A passionate frontend developer from Philippines</h3>
 
-<h3 align="left">Connect with me:</h3>
+<h3 align="left">Connect with me: s.nique.558956@umindanao.edu.ph</h3>
 <p align="left">
 </p>
 
